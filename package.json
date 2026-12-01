@@ -1,0 +1,30 @@
+{
+  "name": "@fiberai/zod-prisma-types",
+  "version": "3.3.10-fiber.2",
+  "description": "Fork of zod-prisma-types (official 3.3.10) with the unmerged upstream fix for Node 25+ (fs.rmSync). zod v3 compatible.",
+  "author": "Chris Hörmann (upstream)",
+  "license": "MIT",
+  "main": "dist/generator.js",
+  "keywords": ["zod", "prisma", "typescript", "schema", "types", "generator", "validation"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fiber-ai/zod-prisma-types.git"
+  },
+  "bin": {
+    "zod-prisma-types": "dist/bin.js"
+  },
+  "files": ["dist"],
+  "peerDependencies": {
+    "@prisma/client": "^4.x.x || ^5.x.x || ^6.x.x || ^7.x.x",
+    "prisma": "^4.x.x || ^5.x.x || ^6.x.x || ^7.x.x",
+    "zod": "^3.25.0 || ^4.0.0"
+  },
+  "dependencies": {
+    "@prisma/client-runtime-utils": "^7.3.0",
+    "@prisma/dmmf": "^7.3.0",
+    "@prisma/generator-helper": "^7.3.0",
+    "code-block-writer": "^13.0.3",
+    "lodash": "^4.17.23",
+    "zod": "^4.3.6"
+  }
+}
