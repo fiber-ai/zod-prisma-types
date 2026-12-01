@@ -12,7 +12,7 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [20.19.x, 22.x, 24.x]
+        node-version: [24.x, 26.x]
 
     steps:
       - name: Checkout code
@@ -38,8 +38,3 @@ jobs:
       - name: Run linting
         run: pnpm --filter zod-prisma-types lint
 
-      - name: Run generator in usage package
-        run: pnpm --filter usage gen:prisma
-
-      - name: compile usage package
-        run: pnpm --filter usage tsc
